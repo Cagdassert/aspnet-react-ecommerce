@@ -1,0 +1,269 @@
+/* frontend/src/pages/OrderSuccessPage.css */
+
+.order-success-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f5f2ed;
+}
+
+.order-success-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  max-width: 1300px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.success-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 50px 40px;
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  background: #3d7a3a;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 48px;
+  font-weight: bold;
+  margin: 0 auto 30px;
+  animation: scaleIn 0.5s ease-in-out;
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.success-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0 0 15px;
+}
+
+.success-message {
+  font-size: 16px;
+  color: #555;
+  margin: 0 0 35px;
+  line-height: 1.6;
+}
+
+.order-number-box {
+  background: #f8f6f2;
+  border: 2px solid #e8dfd5;
+  border-radius: 8px;
+  padding: 25px;
+  margin: 35px 0;
+}
+
+.order-label {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.order-number {
+  font-size: 32px;
+  font-weight: 700;
+  color: #3d7a3a;
+  letter-spacing: 2px;
+  margin: 15px 0;
+  font-family: "Courier New", monospace;
+}
+
+.copy-button {
+  background: #3d7a3a;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+.copy-button:hover {
+  background: #2d5f2e;
+}
+
+.info-section {
+  background: #f0f8f0;
+  border-left: 4px solid #3d7a3a;
+  padding: 20px;
+  margin: 30px 0;
+  text-align: left;
+  border-radius: 4px;
+}
+
+.info-text {
+  margin: 10px 0;
+  font-size: 15px;
+  color: #333;
+  line-height: 1.6;
+}
+
+.info-text:first-child {
+  margin-top: 0;
+}
+
+.info-text:last-child {
+  margin-bottom: 0;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.btn-tracking,
+.btn-continue {
+  padding: 14px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-tracking {
+  background: #3d7a3a;
+  color: white;
+}
+
+.btn-tracking:hover {
+  background: #2d5f2e;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(61, 122, 58, 0.3);
+}
+
+.btn-continue {
+  background: #e8dfd5;
+  color: #3d7a3a;
+}
+
+.btn-continue:hover {
+  background: #ddd2c6;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Mobile Responsive */
+@media (max-width: 900px) {
+  .success-card {
+    padding: 40px 30px;
+  }
+
+  .success-title {
+    font-size: 24px;
+  }
+
+  .order-number {
+    font-size: 28px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .btn-tracking,
+  .btn-continue {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .order-success-container {
+    padding: 20px 15px;
+  }
+
+  .success-card {
+    padding: 30px 20px;
+  }
+
+  .success-icon {
+    width: 70px;
+    height: 70px;
+    font-size: 40px;
+    margin-bottom: 20px;
+  }
+
+  .success-title {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+
+  .success-message {
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+
+  .order-number-box {
+    padding: 20px;
+    margin: 25px 0;
+  }
+
+  .order-label {
+    font-size: 12px;
+    margin-bottom: 8px;
+  }
+
+  .order-number {
+    font-size: 24px;
+    letter-spacing: 1px;
+  }
+
+  .copy-button {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .info-section {
+    padding: 15px;
+    margin: 20px 0;
+  }
+
+  .info-text {
+    font-size: 13px;
+    margin: 8px 0;
+  }
+
+  .action-buttons {
+    gap: 10px;
+    margin-top: 30px;
+  }
+
+  .btn-tracking,
+  .btn-continue {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+}

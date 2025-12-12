@@ -1,0 +1,245 @@
+/* ============================
+   ADMIN KULLANICI YÖNETİMİ TASARIMI
+   ============================ */
+
+.admin-users-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f2ed;
+  min-height: 100vh;
+}
+
+/* ÜST NAV */
+.admin-top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  margin-bottom: 25px;
+}
+
+.admin-top-nav h2 {
+  margin: 0;
+  color: #5b3f26;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.admin-top-nav button {
+  padding: 8px 16px;
+  margin-left: 8px;
+  background: #d4a574;
+  color: white;
+  border: none;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.admin-top-nav button:hover {
+  background: #b68552;
+}
+
+/* KART */
+.admin-users-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.admin-users-card h3 {
+  color: #6b4423;
+  margin: 0 0 20px 0;
+  font-size: 18px;
+}
+
+/* HEADER */
+.admin-users-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.admin-users-header h3 {
+  flex: 0 0 auto;
+}
+
+/* FİLTRELER */
+.admin-users-filters {
+  display: flex;
+  gap: 12px;
+  flex: 1;
+  min-width: 300px;
+}
+
+.admin-search-input,
+.admin-role-filter {
+  padding: 10px 12px;
+  border: 1px solid #d7c9b8;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.admin-search-input {
+  flex: 1;
+}
+
+.admin-search-input:focus,
+.admin-role-filter:focus {
+  border-color: #d4a574;
+  box-shadow: 0 0 0 2px rgba(212, 165, 116, 0.25);
+  outline: none;
+}
+
+.admin-search-input::placeholder {
+  color: #b8a898;
+}
+
+/* TABLO */
+.admin-users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-users-table th,
+.admin-users-table td {
+  padding: 12px 10px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  font-size: 14px;
+}
+
+.admin-users-table th {
+  background: #f9f5ef;
+  color: #6b4423;
+  font-weight: 700;
+}
+
+.admin-users-table tbody tr:hover {
+  background: #f9f5ef;
+}
+
+/* ROLE BADGE */
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.role-user {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.role-admin {
+  background: #fff4e6;
+  color: #d97706;
+}
+
+/* LOADING / EMPTY */
+.admin-users-loading,
+.admin-users-empty {
+  text-align: center;
+  padding: 30px 20px;
+  color: #8b7a6f;
+}
+
+/* FOOTER */
+.admin-users-footer {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  color: #8b7a6f;
+  font-size: 14px;
+}
+
+.admin-users-footer strong {
+  color: #5b3f26;
+  font-weight: 700;
+}
+
+/* ERROR / INFO */
+.error-message {
+  padding: 10px 14px;
+  background: #ffe6e6;
+  color: #c0392b;
+  border-left: 4px solid #c0392b;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.info-message {
+  padding: 10px 14px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  border-left: 4px solid #2e7d32;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .admin-users-header {
+    flex-direction: column;
+  }
+
+  .admin-users-filters {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .admin-search-input,
+  .admin-role-filter {
+    width: 100%;
+  }
+
+  .admin-users-table {
+    font-size: 13px;
+  }
+
+  .admin-users-table th,
+  .admin-users-table td {
+    padding: 8px 6px;
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-users-container {
+    padding: 15px 10px;
+  }
+
+  .admin-users-table th:nth-child(4),
+  .admin-users-table td:nth-child(4),
+  .admin-users-table th:nth-child(5),
+  .admin-users-table td:nth-child(5) {
+    display: none;
+  }
+
+  .admin-users-table th,
+  .admin-users-table td {
+    padding: 6px 4px;
+    font-size: 12px;
+  }
+
+  .role-badge {
+    padding: 3px 8px;
+    font-size: 11px;
+  }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Arka plan -->
+  <rect width="400" height="400" fill="#f5f2ed"/>
+  
+  <!-- Dış daire -->
+  <circle cx="200" cy="200" r="190" fill="none" stroke="#2d5f2e" stroke-width="10"/>
+  
+  <!-- Dağ -->
+  <path d="M 100 200 L 160 110 L 190 150 L 240 80 L 280 200" fill="none" stroke="#2d5f2e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Saf Yayla yazısı -->
+  <text x="200" y="260" font-family="Georgia, serif" font-size="72" font-weight="bold" fill="#2d5f2e" text-anchor="middle" font-style="italic">Saf Yayla</text>
+  
+  <!-- Alt yazı -->
+  <path id="circlePath" d="M 50, 200 A 150,150 0 0,1 350,200" fill="none"/>
+  <text font-family="Arial, sans-serif" font-size="18" fill="#2d5f2e" letter-spacing="2" font-weight="600">
+    <textPath href="#circlePath" startOffset="50%" text-anchor="middle">
+      DOĞAL YÖRESEL LEZZETTER
+    </textPath>
+  </text>
+</svg>

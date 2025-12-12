@@ -1,0 +1,250 @@
+/* ============================
+   ADMIN DASHBOARD TASARIMI
+   ============================ */
+
+* {
+  box-sizing: border-box;
+}
+
+.admin-dashboard {
+  min-height: 100vh;
+  background: #f5f2ed;
+  font-family: "Segoe UI", sans-serif;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* Header */
+.admin-header {
+  display: none;
+  background: #ffffff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  margin-bottom: 30px;
+}
+
+.admin-logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #5b3f26;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.admin-logo:hover {
+  color: #d4a574;
+}
+
+.admin-user-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.admin-user-info {
+  font-size: 14px;
+  color: #5b3f26;
+  font-weight: 500;
+}
+
+.user-role {
+  color: #d4a574;
+  font-weight: 600;
+}
+
+.btn-admin-logout {
+  padding: 8px 16px;
+  background-color: #c84b31;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-admin-logout:hover {
+  background-color: #a83a24;
+}
+
+/* Main Content */
+.admin-main {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.admin-welcome {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.admin-welcome h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: #5b3f26;
+}
+
+.admin-welcome p {
+  font-size: 16px;
+  color: #7d6b5f;
+  margin: 0;
+}
+
+/* Admin Cards */
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.admin-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 25px;
+  text-decoration: none;
+  color: #5b3f26;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.admin-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: #d4a574;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.admin-card:hover::before {
+  transform: scaleX(1);
+}
+
+.admin-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.admin-card.products:hover {
+  border-top: 4px solid #d4a574;
+}
+
+.admin-card.orders:hover {
+  border-top: 4px solid #d4a574;
+}
+
+.admin-card.stats:hover {
+  border-top: 4px solid #d4a574;
+}
+
+.admin-card.users:hover {
+  border-top: 4px solid #d4a574;
+}
+
+.card-icon {
+  font-size: 50px;
+  margin-bottom: 15px;
+  color: #d4a574;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.admin-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 10px;
+  color: #5b3f26;
+}
+
+.admin-card p {
+  font-size: 13px;
+  color: #8b7a6f;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Specific Card Colors */
+.admin-card.products .card-icon {
+  color: #d4a574;
+}
+
+.admin-card.orders .card-icon {
+  color: #d4a574;
+}
+
+.admin-card.stats .card-icon {
+  color: #d4a574;
+}
+
+.admin-card.users .card-icon {
+  color: #d4a574;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 15px 25px;
+  }
+
+  .admin-user-section {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .admin-main {
+    padding: 25px 20px;
+  }
+
+  .admin-welcome h1 {
+    font-size: 26px;
+  }
+
+  .admin-welcome p {
+    font-size: 14px;
+  }
+
+  .admin-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-welcome h1 {
+    font-size: 22px;
+  }
+
+  .admin-card {
+    padding: 20px 15px;
+  }
+
+  .card-icon {
+    font-size: 40px;
+  }
+
+  .admin-card h3 {
+    font-size: 18px;
+  }
+
+  .admin-cards {
+    grid-template-columns: 1fr;
+  }
+}

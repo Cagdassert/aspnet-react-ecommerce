@@ -1,0 +1,262 @@
+/* ============================
+   ADMIN ÜRÜN YÖNETİMİ TASARIMI
+   ============================ */
+
+.admin-products-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5f2ed;
+  min-height: 100vh;
+}
+
+/* ÜST NAV */
+.admin-top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+  margin-bottom: 25px;
+}
+
+.admin-top-nav h2 {
+  margin: 0;
+  color: #5b3f26;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.admin-top-nav button {
+  padding: 8px 16px;
+  margin-left: 8px;
+  background: #d4a574;
+  color: white;
+  border: none;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.admin-top-nav button:hover {
+  background: #b68552;
+}
+
+/* LAYOUT */
+.admin-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 2fr;
+  gap: 25px;
+}
+
+/* SOL TARAF (FORM) */
+.admin-form-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.admin-form-card h3 {
+  margin-bottom: 15px;
+  color: #6b4423;
+}
+
+.admin-product-form label {
+  display: block;
+  font-weight: 600;
+  color: #5b3f26;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+.admin-product-form input,
+.admin-product-form textarea,
+.admin-product-form select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d7c9b8;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.admin-product-form input:focus,
+.admin-product-form textarea:focus,
+.admin-product-form select:focus {
+  border-color: #d4a574;
+  box-shadow: 0 0 0 2px rgba(212,165,116,0.25);
+  outline: none;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.form-buttons button {
+  flex: 1;
+  padding: 10px;
+  background: #4caf50;
+  border: none;
+  color: white;
+  font-weight: 700;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.form-buttons button:hover {
+  background: #3d8e41;
+}
+
+.form-buttons button:nth-child(2) {
+  background: #c84b31;
+}
+
+.form-buttons button:nth-child(2):hover {
+  background: #a83a24;
+}
+
+/* IMAGE PREVIEW */
+.image-preview img {
+  width: 100%;
+  max-height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* SAĞ TARAF (LİSTE) */
+.admin-list-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.admin-list-card h3 {
+  color: #6b4423;
+  margin-bottom: 15px;
+}
+
+.admin-products-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-products-table th,
+.admin-products-table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  font-size: 14px;
+}
+
+.admin-products-table th {
+  background: #f9f5ef;
+  color: #6b4423;
+  font-weight: 700;
+}
+
+.admin-products-table td img {
+  border-radius: 8px;
+}
+
+.admin-products-table button {
+  padding: 6px 10px;
+  background: #d4a574;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+  font-size: 12px;
+  margin-right: 5px;
+}
+
+.admin-products-table button:hover {
+  background: #b68552;
+}
+
+.admin-products-table button:last-child {
+  background: #c84b31;
+}
+
+.admin-products-table button:last-child:hover {
+  background: #a83a24;
+}
+
+/* ERROR / INFO */
+.error-message {
+  padding: 10px 14px;
+  background: #ffe6e6;
+  color: #c0392b;
+  border-left: 4px solid #c0392b;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.info-message {
+  padding: 10px 14px;
+  background: #e8f5e9;
+  color: #2e7d32;
+  border-left: 4px solid #2e7d32;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .admin-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-products-container {
+    padding: 15px 10px;
+  }
+
+  .admin-top-nav {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .admin-form-card,
+  .admin-list-card {
+    padding: 16px;
+  }
+
+  .admin-products-table {
+    font-size: 12px;
+  }
+
+  .admin-products-table th,
+  .admin-products-table td {
+    padding: 8px 6px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .form-row label {
+    flex: 1;
+  }
+}
